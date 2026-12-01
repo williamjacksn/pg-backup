@@ -1,7 +1,7 @@
 # The following line is for Dependabot.
 # When a new version of PostgreSQL is available,
 # update the client version in the apt-get command below
-FROM postgres:18
+FROM postgres:19
 
 FROM ghcr.io/astral-sh/uv:0.13.10-trixie-slim
 
